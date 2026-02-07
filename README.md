@@ -2,8 +2,6 @@
 
 **SurvivLA** is an AI-powered policy navigation tool designed to help cancer patients in Los Angeles overcome non-medical barriers to care. By analyzing a patient's financial, housing, and insurance status, the system matches them with specific California state protections (like SB 987, SB 496) and generates professional advocacy emails to cut through bureaucracy.
 
-![SurvivLA Dashboard](https://via.placeholder.com/800x400?text=SurvivLA+Dashboard+Preview)
-
 ---
 
 ## 🚀 Quick Start Guide
