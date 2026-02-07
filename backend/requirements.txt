@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+python-dotenv
+pydantic
+requests
+# Optional: Kept for future PDF/AI expansion, but not strictly needed for current demo
+langchain
+langchain-huggingface
+langchain-community
+huggingface_hub
+faiss-cpu
+pypdf

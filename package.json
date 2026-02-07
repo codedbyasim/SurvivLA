@@ -1,0 +1,14 @@
+{
+  "name": "survivla",
+  "version": "1.0.0",
+  "description": "This project is an AI-powered decision support system designed for cancer patients in Los Angeles to navigate complex California policies and advocate for change.",
+  "type": "module",
+  "scripts": {
+    "frontend": "cd frontend && npm run dev",
+    "backend": "cd backend && python main.py",
+    "dev": "npx concurrently \"npm run frontend\" \"npm run backend\""
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}

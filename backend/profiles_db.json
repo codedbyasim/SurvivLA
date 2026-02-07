@@ -1,0 +1,62 @@
+{
+    "asim": {
+        "id": "asim",
+        "location": {
+            "zip_code": "90033",
+            "city": "Los Angeles",
+            "housing_status": "Renter",
+            "monthly_rent_cost": 2200.0
+        },
+        "financials": {
+            "insurance_type": "Medi-Cal",
+            "employment_type": "Gig Economy",
+            "monthly_income": 3000.0
+        },
+        "medical_context": {
+            "cancer_type": "Lung Cancer",
+            "stage": "Stage 3",
+            "requires_biomarker_testing": true,
+            "treatment_center_distance_miles": 15.0
+        }
+    },
+    "test_user": {
+        "id": "test_user",
+        "location": {
+            "zip_code": "90033",
+            "city": "Los Angeles",
+            "housing_status": "Renter",
+            "monthly_rent_cost": 2900.0
+        },
+        "financials": {
+            "insurance_type": "Medi-Cal",
+            "employment_type": "Gig Economy",
+            "monthly_income": 3000.0
+        },
+        "medical_context": {
+            "cancer_type": "Lung Cancer",
+            "stage": "Stage 3",
+            "requires_biomarker_testing": true,
+            "treatment_center_distance_miles": 15.0
+        }
+    },
+    "rehan": {
+        "id": "rehan",
+        "location": {
+            "zip_code": "90033",
+            "city": "Los Angeles",
+            "housing_status": "Renter",
+            "monthly_rent_cost": 2200.0
+        },
+        "financials": {
+            "insurance_type": "Medi-Cal",
+            "employment_type": "Gig Economy",
+            "monthly_income": 3000.0
+        },
+        "medical_context": {
+            "cancer_type": "Lung Cancer",
+            "stage": "Stage 3",
+            "requires_biomarker_testing": true,
+            "treatment_center_distance_miles": 15.0
+        }
+    }
+}
